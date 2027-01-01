@@ -20,7 +20,7 @@ If you have any ideas for what you might want to see in the future do leave your
 ## Installation
 * Download the [latest version](https://github.com/FlowerField123/ToolUpgrade/raw/refs/heads/main/ToolUpgrade.modcomponent) in release and place the .modcomponent file in mods folder
 
-* If you're using CandleLight, you can install [CL_ToolUpgrade.modcomponent](https://github.com/FlowerField123/ToolUpgrade/raw/refs/heads/main/CL_ToolUpgrade.modcomponent) instead to receive an extra blueprint (Cooking Oil)
+* If you're using CandleLight, you will receive the additional Raw Fat -> Cooking Oil blueprint. If you are not, disregard any errors that may show up in your log. I promise, it's fine <3
 
 * Requires [Modder's Tool Box](https://github.com/Jods-Its/Modders-Gear-Toolbox/releases) and [ModComponent](https://github.com/dommrogers/ModComponent) with its dependencies
 
