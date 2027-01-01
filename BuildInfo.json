@@ -1,6 +1,6 @@
 {
   "Name": "Tool Upgrade",
-  "Version": "1.1.1",
+  "Version": "2.0",
   "Author": "Flower Field"
   "Requires": ["ToolUpgrade.Shared"]
 }
