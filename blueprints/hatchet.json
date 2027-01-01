@@ -1,0 +1,17 @@
+{
+    "Name": "blueprint_hatchet",
+    "RequiredGear":[{"Item":"GEAR_Hardwood","Count":1},{"Item":"GEAR_HatchetHead","Count":1}],
+    "KeroseneLitersRequired": 0,
+    "GunpowderRequired": 0,
+    "RequiredTool": "GEAR_SimpleTools",
+    "OptionalTools": [],
+    "RequiredCraftingLocation": "Workbench",
+    "RequiresLitFire": false,
+    "RequiresLight": true,
+    "CraftedResult": "GEAR_Hatchet",
+    "CraftedResultCount": 1,
+    "DurationMinutes": 120,
+    "CraftingAudio": "",
+    "AppliedSkill" : "None",
+    "ImprovedSkill" : "None"
+}
