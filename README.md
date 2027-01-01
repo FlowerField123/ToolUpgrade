@@ -1,5 +1,5 @@
 # Working Hard or Hardly Working?
-
+![thumbnail](images/ToolUpgrades_Thumbnail.tiff)
 # Disclaimer
 No AI was used in the making of this mod, nor its assets. Any errors are 100% free-range human made.
 
