@@ -1,14 +1,59 @@
 {
-	"GAMEPLAY_BowWoodwrightHandle" : {
+	"GAMEPLAY_HatchetHead" : {
+		"English" : "Hatchet Head",
+		"Turkish" : "Balta başı",
+		"Italian": "Testa di ascia",
+		"Japanese" : "斧の刃",
+		"French" : "Tête de hache",
+	},
+	"GAMEPLAY_HatchetHeadDescription" : {
+		"English" : "A sharp axe head. It would be better attached to a handle.",
+		"Turkish" : "Keskin bir balta başı. Bir sapa bağlı olması daha iyi olurdu.",
+		"Italian": "Una testa affilata di ascia. Sarebbe stato meglio se fosse attaccato a un manico.",
+		"Japanese" : "鋭い斧の刃だ。柄に取り付けた方がいい。",
+		"French" : "Une tête de hache tranchante. Il vaudrait mieux la fixer à un manche.",
+	},
+	"GAMEPLAY_KnifeBlade" : {
+		"English" : "Knife Blade",
+		"Turkish" : "Bıçak Bıçağı",
+		"Italian": "Lama del coltello",
+		"Japanese" : "ナイフの刃",
+		"French" : "Lame de couteau",
+	},
+	"GAMEPLAY_KnifeBladeDescription" : {
+		"English" : "A sharp blade. It would be better attached to a handle.",
+		"Turkish" : "Keskin bir bıçak. Bir sapa takılı olması daha iyi olurdu.",
+		"Italian": "Una lama affilata. Sarebbe meglio se fosse fissata a un manico.",
+		"Japanese" : "鋭い刃だ。柄に取り付けた方がいい。",
+		"French" : "Une lame tranchante. Il vaudrait mieux la fixer à un manche.",
+	},
+	"GAMEPLAY_Bow_WoodwrightHandle" : {
 		"English" : "Improvised Handle",
 		"Turkish" : "Doğaçlama Sap",
 		"Italian": "Manico Improvvisato",
-		"Japanese" : "即席のハンドル"
+		"Japanese" : "即席のハンドル",
+		"French" : "Poignée improvisée",
 	},
-	"GAMEPLAY_BowWoodwrightHandleDescription" : {
+	"GAMEPLAY_Bow_WoodwrightHandleDescription" : {
 		"English" : "A piece of metal wrapped in cloth. Could be useful on a tool or weapon.",
 		"Turkish" : "Kumaşla sarılmış bir metal parçası. Bir alet veya silah üzerinde kullanışlı olabilir.",
 		"Italian": "Un pezzo di metallo avvolto in stoffa. Può essere utile su un attrezzo o arma.",
-		"Japanese" : "布で巻かれた金属片。道具や武器に使えるかもしれない。"
+		"Japanese" : "布で巻かれた金属片。道具や武器に使えるかもしれない。",
+		"French" : "Un morceau de métal enveloppé dans du tissu. Pourrait servir sur un outil ou une arme.",
+	},
+	"GAMEPLAY_KnifeHandle" : {
+		"English" : "Knife Handle",
+		"Turkish" : "Bıçak Sapı",
+		"Italian": "Manico del coltello",
+		"Japanese" : "ナイフのハンドル",
+		"French" : "Manche de couteau",
+	},
+	"GAMEPLAY_KnifeHandleDescription" : {
+		"English" : "A finely shaped piece of wood. Would pair nicely with a blade.",
+		"Turkish" : "İnce işlenmiş bir tahta parçası. Bıçakla güzel bir uyum sağlardı.",
+		"Italian": "Un pezzo di legno dalla forma raffinata. Si abbinerebbe bene a una lama.",
+		"Japanese" : "見事に形作られた木片。刃物と組み合わせると良さそうだ。",
+		"French" : "Une pièce de bois aux formes soignées. Elle s'accorderait bien avec une lame.",
 	}
+
 }
